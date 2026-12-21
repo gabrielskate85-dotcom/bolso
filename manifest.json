@@ -1,0 +1,16 @@
+{
+  "name": "Bolso – finanças pessoais",
+  "short_name": "Bolso",
+  "description": "Projeção de dívidas, fluxo de caixa, agenda de pagamentos e controle do carro.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f2f7",
+  "theme_color": "#f2f2f7",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
